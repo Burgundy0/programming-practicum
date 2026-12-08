@@ -1,0 +1,2 @@
+# Внешних зависимостей нет — только стандартная библиотека Python (tkinter).
+# На Arch/CachyOS для tkinter нужен системный пакет: sudo pacman -S tk
