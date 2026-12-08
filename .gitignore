@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.python-version
+.vscode/
+.idea/
+*.mp4
