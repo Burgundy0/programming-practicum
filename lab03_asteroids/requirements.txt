@@ -1,0 +1,4 @@
+# Внешних зависимостей нет — только стандартная библиотека Python.
+# tkinter: на Arch/CachyOS — sudo pacman -S tk
+# Звук (опционально): paplay (pipewire-pulse) или aplay (alsa-utils);
+# при отсутствии плеера игра автоматически работает в тихом режиме.
